@@ -4,19 +4,19 @@ Thanks for looking. Everything is pre-alpha, so a bug report is already a contri
 
 ## Where things live
 
-The repos on GitHub are read-only mirrors. Development happens on GitLab at [gitlab.techtailors.net/slopkit](https://gitlab.techtailors.net/slopkit), and every push to `main` there is copied here.
+The repos on GitHub are read-only mirrors. Development happens on our own GitLab, and every push to `main` there is copied here.
 
 ## Issues
 
 Open issues here on GitHub, on the repo they're about. Say what you ran, what you expected, and what happened instead. Paste the full output; don't paraphrase it.
 
-For feature ideas, or to vote on what gets built next, use [community.slopkit.dev](https://community.slopkit.dev).
+For feature ideas, or to vote on what gets built next, use [community.slopkit.dev](https://community.slopkit.dev/).
 
 ## Pull requests
 
-PRs are welcome here too. Since GitHub is a mirror, I don't merge them on GitHub: I pull your branch into GitLab, review and merge it there, and the mirror brings it back. If your commits land unchanged, GitHub closes the PR as merged and keeps you as the author. If I squash or adjust them, I'll close the PR by hand and link the commit.
+Pull requests are welcome here too. Since GitHub is a mirror, I don't merge them on GitHub: I pull your branch into GitLab, review and merge it there, and the mirror brings it back. If your commits land unchanged, GitHub closes the pull request as merged and keeps you as the author. If I squash or adjust them, I close the pull request by hand and link the commit.
 
-Before you open a big PR, open an issue first so we can agree on the approach.
+Before you open a big pull request, open an issue first so we can agree on the approach.
 
 ## Licence
 
