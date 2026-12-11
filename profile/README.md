@@ -46,7 +46,7 @@ Get it deployed and onto machines.
 | Product | What it does | Site | Source |
 |---|---|---|---|
 | **Hurl** | Deploys from one `deploy.nix` | [hurl.slopkit.dev](https://hurl.slopkit.dev/) | [slopkit/hurl](https://github.com/slopkit/hurl) |
-| **Cram** | A whole environment in one file | [cram-demo.slopkit.dev](https://cram-demo.slopkit.dev/) | [slopkit/cram](https://github.com/slopkit/cram) |
+| **Cram** | A whole environment in one file | [cram.slopkit.dev](https://cram.slopkit.dev/) | [slopkit/cram](https://github.com/slopkit/cram) |
 | **Hoard** | Buckets and keys from a manifest | [hoard.slopkit.dev](https://hoard.slopkit.dev/) | Not public yet |
 
 ## Monitor
@@ -58,6 +58,7 @@ See what it does once it is out there.
 | **Analytics** | Events, commands and metrics in one place | [rat.slopkit.dev](https://rat.slopkit.dev/) | [slopkit/analytics](https://github.com/slopkit/analytics) |
 | **Stalker** | Tracing without touching the code | [stalker.slopkit.dev](https://stalker.slopkit.dev/) | [slopkit/stalker](https://github.com/slopkit/stalker) |
 | **Gawk** | Dashboards over the data you have | [gawk.slopkit.dev](https://gawk.slopkit.dev/) | Not public yet |
+| **Mob** | Feature requests, votes and changelogs in one place | [mob.slopkit.dev](https://mob.slopkit.dev/) | [slopkit/mob](https://github.com/slopkit/mob) |
 
 ---
 
