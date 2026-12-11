@@ -58,6 +58,7 @@ See what it does once it is out there.
 | **Analytics** | Events, commands and metrics in one place | [rat.slopkit.dev](https://rat.slopkit.dev/) | [slopkit/analytics](https://github.com/slopkit/analytics) |
 | **Stalker** | Tracing without touching the code | [stalker.slopkit.dev](https://stalker.slopkit.dev/) | [slopkit/stalker](https://github.com/slopkit/stalker) |
 | **Gawk** | Dashboards over the data you have | [gawk.slopkit.dev](https://gawk.slopkit.dev/) | Not public yet |
+| **Mob** | Feature requests, votes and changelogs in one place | [mob.slopkit.dev](https://mob.slopkit.dev/) | [slopkit/mob](https://github.com/slopkit/mob) |
 
 ---
 
