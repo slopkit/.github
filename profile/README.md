@@ -46,7 +46,7 @@ Get it deployed and onto machines.
 | Product | What it does | Site | Source |
 |---|---|---|---|
 | **Hurl** | Deploys from one `deploy.nix` | [hurl.slopkit.dev](https://hurl.slopkit.dev/) | [slopkit/hurl](https://github.com/slopkit/hurl) |
-| **Cram** | A whole environment in one file | [cram-demo.slopkit.dev](https://cram-demo.slopkit.dev/) | [slopkit/cram](https://github.com/slopkit/cram) |
+| **Cram** | A whole environment in one file | [cram.slopkit.dev](https://cram.slopkit.dev/) | [slopkit/cram](https://github.com/slopkit/cram) |
 | **Hoard** | Buckets and keys from a manifest | [hoard.slopkit.dev](https://hoard.slopkit.dev/) | Not public yet |
 
 ## Monitor
