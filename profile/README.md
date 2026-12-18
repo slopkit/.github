@@ -62,6 +62,6 @@ See what it does once it is out there.
 
 ---
 
-[slopkit.dev](https://slopkit.dev/) · [Mob](https://community.slopkit.dev/), the community hub ([slopkit/mob](https://github.com/slopkit/mob)) · Bugs go in an issue on the repo they're about; see [CONTRIBUTING](https://github.com/slopkit/.github/blob/main/CONTRIBUTING.md) for pull requests. Licensed under EUPL-1.2.
+[slopkit.dev](https://slopkit.dev/) · [Community](https://community.slopkit.dev/) ([slopkit/mob](https://github.com/slopkit/mob)) · Bugs go in an issue on the repo they're about; see [CONTRIBUTING](https://github.com/slopkit/.github/blob/main/CONTRIBUTING.md) for pull requests. Licensed under EUPL-1.2.
 
 Made by [wito](https://wito.dev/).
